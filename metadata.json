@@ -1,0 +1,6 @@
+{
+  "name": "Parivahan Scrappers",
+  "description": "Authorized 2-Wheeler (Bike & Scooter) Scrapping Service - Instant Scrap Quote, Free Doorstep Pickup, Instant Payment, and Certificate of Deposit Support across Delhi NCR & India.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,44 @@
+[
+  {
+    "id": "ASI-2026-9842",
+    "createdAt": "2026-08-02 10:30 AM",
+    "customerName": "Rajesh Sharma",
+    "phoneNumber": "9818812345",
+    "city": "Noida Sector 62",
+    "address": "Plot B-14, Sector 62, Noida, UP",
+    "vehicleDetails": {
+      "type": "bike",
+      "brand": "Hero Honda",
+      "model": "Splendor Plus",
+      "year": 2007,
+      "regNumber": "UP-16-AX-4821"
+    },
+    "offeredPrice": 8500,
+    "pickupDate": "2026-08-04",
+    "pickupTimeSlot": "11:00 AM - 01:00 PM",
+    "status": "PAYMENT_COMPLETED",
+    "chassisCutProofUrl": "https://images.unsplash.com/photo-1558981403-c5f9899a28bc?auto=format&fit=crop&w=600&q=80",
+    "codCertificateNumber": "COD-RVSF-ND-2026-88412"
+  },
+  {
+    "id": "ASI-2026-7319",
+    "createdAt": "2026-08-04 02:15 PM",
+    "customerName": "Amit Yadav",
+    "phoneNumber": "9876543210",
+    "city": "Najafgarh, Dwarka (HQ)",
+    "address": "Near Metro Pillar 84, Najafgarh, Delhi",
+    "vehicleDetails": {
+      "type": "scooter",
+      "brand": "Honda",
+      "model": "Activa 3G",
+      "year": 2011,
+      "regNumber": "DL-9S-BY-3301"
+    },
+    "offeredPrice": 9200,
+    "pickupDate": "2026-08-06",
+    "pickupTimeSlot": "02:00 PM - 05:00 PM",
+    "status": "SCHEDULED",
+    "chassisCutProofUrl": "https://images.unsplash.com/photo-1568772585407-9361f9bf3a87?auto=format&fit=crop&w=600&q=80",
+    "codCertificateNumber": "COD-RVSF-ND-2026-73190"
+  }
+]
